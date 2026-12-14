@@ -10,7 +10,7 @@ J'apprends surtout en construisant : un modèle de scoring crédit, une voiture 
 | --- | --- | --- |
 | [assistant-alternance-rag](https://github.com/STEPHANIE3004/assistant-alternance-rag) ([démo](https://assistant-alternance.streamlit.app)) | Assistant RAG qui répond aux questions sur les offres d'alternance en citant ses sources | Python, ChromaDB, FastAPI, Streamlit, Docker |
 | [AlternanceAI](https://github.com/STEPHANIE3004/AlternanceAI) | Application web de suivi de candidatures, avec CV et lettres générés par IA | Python, Flask, SQLite, API Claude |
-| [scoring-credit-ml](https://github.com/STEPHANIE3004/scoring-credit-ml) | Probabilité de défaut sur 1 000 dossiers de crédit (AUC-ROC 0,79 en validation croisée), servie par une API FastAPI avec Docker et intégration continue | scikit-learn, XGBoost, FastAPI, Docker, GitHub Actions |
+| [scoring-credit-ml](https://github.com/STEPHANIE3004/scoring-credit-ml) | Probabilité de défaut sur 1 000 dossiers de crédit (AUC-ROC 0,80), servie par une API FastAPI avec Docker et intégration continue | scikit-learn, XGBoost, FastAPI, Docker, GitHub Actions |
 | [voiture-robot-intelligente](https://github.com/STEPHANIE3004/voiture-robot-intelligente) | Somnolence détectée sur 5 signaux du visage à 30 images/s, puis stationnement automatique | Raspberry Pi, Arduino, OpenCV, MediaPipe |
 | [monitoring-capteurs-iot](https://github.com/STEPHANIE3004/monitoring-capteurs-iot) | ESP32 et MQTT en haut, drivers UART et I2C écrits dans les registres en bas | C, ESP32, STM32, ATmega328P |
 | [DeepEmotion-Vision](https://github.com/STEPHANIE3004/DeepEmotion-Vision) | 7 émotions reconnues en temps réel par webcam | TensorFlow/Keras, OpenCV |
