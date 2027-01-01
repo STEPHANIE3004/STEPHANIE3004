@@ -1,32 +1,48 @@
 # Stéphanie Mangoua
 
-Élève ingénieure à l'ESIEA (Paris), je travaille entre la data, l'IA, l'embarqué et le développement logiciel. Je cherche une **alternance de 24 mois à partir de septembre 2027** (2 semaines école / 2 semaines entreprise), partout en France.
+Élève ingénieure à l'ESIEA (Paris), je construis des outils simples à partir de données, d'IA et de cartes électroniques.
 
-J'apprends surtout en construisant : un modèle de scoring crédit, une voiture robot qui repère la somnolence du conducteur, des drivers écrits directement dans les registres d'un STM32, et l'application qui suit mes propres candidatures.
+**Je cherche une alternance de 24 mois à partir de septembre 2027**, au rythme de 2 semaines à l'école et 2 semaines en entreprise, partout en France.
 
-## Projets à voir en premier
+## À voir en premier : Altia
 
-| Projet | En deux mots | Outils |
+**[Essayer Altia](https://stephanie3004.github.io/assistant-alternance-rag/)** · [Poser une question aux offres](https://assistant-alternance.streamlit.app) · [Lire le code](https://github.com/STEPHANIE3004/assistant-alternance-rag)
+
+On dépose son CV, et Altia surligne dans chaque offre d'alternance ce que l'on a déjà et ce qui manque. Le CV reste sur l'appareil. Un assistant répond aussi aux questions en citant ses sources.
+
+*Python, FastAPI, JavaScript, Streamlit, Docker. Recherche évaluée sur 50 questions (MRR 0,95), 149 tests automatiques.*
+
+## Mes projets
+
+### Données et IA
+
+| Projet | Ce que ça fait | Technique |
 | --- | --- | --- |
-| [assistant-alternance-rag](https://github.com/STEPHANIE3004/assistant-alternance-rag) ([démo](https://assistant-alternance.streamlit.app)) | Assistant RAG qui répond aux questions sur les offres d'alternance en citant ses sources | Python, ChromaDB, FastAPI, Streamlit, Docker |
-| [AlternanceAI](https://github.com/STEPHANIE3004/AlternanceAI) | Application web de suivi de candidatures, avec CV et lettres générés par IA | Python, Flask, SQLite, API Claude |
-| [scoring-credit-ml](https://github.com/STEPHANIE3004/scoring-credit-ml) | Probabilité de défaut sur 1 000 dossiers de crédit (AUC-ROC 0,80), servie par une API FastAPI avec Docker et intégration continue | scikit-learn, XGBoost, FastAPI, Docker, GitHub Actions |
-| [voiture-robot-intelligente](https://github.com/STEPHANIE3004/voiture-robot-intelligente) | Somnolence détectée sur 5 signaux du visage à 30 images/s, puis stationnement automatique | Raspberry Pi, Arduino, OpenCV, MediaPipe |
-| [monitoring-capteurs-iot](https://github.com/STEPHANIE3004/monitoring-capteurs-iot) | ESP32 et MQTT en haut, drivers UART et I2C écrits dans les registres en bas | C, ESP32, STM32, ATmega328P |
-| [DeepEmotion-Vision](https://github.com/STEPHANIE3004/DeepEmotion-Vision) | 7 émotions reconnues en temps réel par webcam | TensorFlow/Keras, OpenCV |
-| [mcp-esieabot](https://github.com/STEPHANIE3004/mcp-esieabot) | Un robot piloté en langage naturel par Claude, grâce à 12 outils MCP | Python, FastMCP, Raspberry Pi |
+| [Mission bornes de recharge](https://github.com/STEPHANIE3004/mission-bornes-idf) (en cours) | Pour un client fictif, avec de vraies données publiques : où installer 100 bornes en Île-de-France ? | Python, SQL, données ouvertes |
+| [Scoring crédit](https://github.com/STEPHANIE3004/scoring-credit-ml) | Entre un bon et un mauvais payeur, le modèle désigne le plus risqué 8 fois sur 10 | scikit-learn, FastAPI, Docker, GitHub Actions, AUC-ROC 0,80 |
+| [AlternanceAI](https://github.com/STEPHANIE3004/AlternanceAI) | L'application qui a remplacé mes tableurs pour suivre plus de 50 candidatures | Flask, SQLite, API Claude |
+| [DeepEmotion-Vision](https://github.com/STEPHANIE3004/DeepEmotion-Vision) | Une webcam reconnaît 7 émotions sur un visage | TensorFlow/Keras, OpenCV |
+
+### Robots et cartes électroniques
+
+| Projet | Ce que ça fait | Technique |
+| --- | --- | --- |
+| [mcp-esieabot](https://github.com/STEPHANIE3004/mcp-esieabot) | Un robot que l'on dirige avec des phrases, grâce à l'IA | FastMCP (12 outils), Raspberry Pi |
+| [Voiture robot](https://github.com/STEPHANIE3004/voiture-robot-intelligente) | Elle repère un conducteur qui s'endort, l'alerte, puis se gare seule | OpenCV, MediaPipe, Raspberry Pi, Arduino |
+| [Monitoring de capteurs](https://github.com/STEPHANIE3004/monitoring-capteurs-iot) | Des capteurs envoient leurs mesures à distance | C, ESP32, MQTT, drivers UART et I2C écrits dans les registres d'un STM32 |
+| [OBRAS](https://github.com/STEPHANIE3004/OBRAS-Robot-Arm) | Un bras robotisé trie des objets par couleur | C/C++, Arduino Mega |
 
 ## Ce que j'utilise
 
-- **Langages :** Python, C, C++, Java, SQL
-- **Data et IA :** Pandas, scikit-learn, XGBoost, TensorFlow/Keras, Hugging Face, OpenCV
-- **Embarqué :** STM32 en bare-metal, Arduino, ESP32, Raspberry Pi, UART, I2C, SPI
-- **Outils :** Git, GitLab CI, GitHub Actions, Docker, FastAPI, Flask, Linux
+- **Langages :** Python, SQL, C, C++, Java
+- **Données et IA :** Power BI, Excel, Pandas, scikit-learn, TensorFlow/Keras, OpenCV, IA générative (RAG, MCP)
+- **Cartes et robots :** STM32, ESP32, Arduino, Raspberry Pi, UART, I2C, SPI
+- **Mise en ligne :** Git, GitHub Actions, GitLab CI, Docker, FastAPI, Flask, Linux
 
-## Projets à venir
+## La suite
 
-- Ajouter à assistant-alternance-rag une comparaison entre un CV et les offres.
-- Un projet de robotique sur l'esieabot.
+- Afficher dans Altia les vraies offres de La bonne alternance, à la place des offres d'exemple.
+- Terminer la mission bornes de recharge.
 
 ## Me contacter
 
